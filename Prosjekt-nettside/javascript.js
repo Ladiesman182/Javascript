@@ -48,6 +48,7 @@ if (lagret !== null) {
     handlekruv = JSON.parse(lagret)
 }
 
+
 function add_kurv() {
     handlekruv.push(id)
     localStorage.setItem("handlekurv", JSON.stringify(handlekruv))
