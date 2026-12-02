@@ -153,9 +153,8 @@ body {
 
 .produkter img {
     width: 100%;
-    height: 50px;
+    height: 200px;
     object-fit: cover;
-    margin-bottom: 14px;
 }
 
 
@@ -203,20 +202,6 @@ body {
     margin-bottom: 16px;
 }
 
-#produktsider button {
-    background: #fff;
-    color: #000;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background 0.25s;
-}
-
-#produktsider button:hover {
-    background: #ccc;
-}
 
 #sok {
     padding: 6px 10px;
@@ -236,4 +221,25 @@ body {
     height: 80px;
     object-fit: cover;
     border-radius: 6px;
+}
+
+#produktsider button {
+  padding: 15px 25px;
+  font-size: 24px;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  color: #fff;
+  background-color: #04AA6D;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 9px #999;
+}
+
+#produktsider button:hover {background-color: #3e8e41}
+
+.button:active {
+  background-color: #3e8e41;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
 }
