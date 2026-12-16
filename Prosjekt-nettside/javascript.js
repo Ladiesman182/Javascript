@@ -73,7 +73,6 @@ function fjern_fra_kurv(index) {
 
 
 function tom_kurv() {
-
     handlekruv = []
     localStorage.setItem("handlekurv", JSON.stringify(handlekruv))
     document.getElementById("kurv-innhold").innerHTML = ""
@@ -88,7 +87,7 @@ if (boks) {
     let sum = 0
     for (let i = 0; i < handlekruv.length; i++) { // Jeg går gjennom alle produktene i handlekurven
         const vare = produkter[handlekruv[i]] // Jeg henter informasjon om produktet
-        
+
         boks.innerHTML += `
             <div class="kruv-rad">
                 <img src="${vare.bilde}" alt="${vare.navn}">
@@ -97,7 +96,7 @@ if (boks) {
                 <button onclick="fjern_fra_kurv(${i})">Fjern</button>
             </div>
         `
-
+ 
         // Jeg legger produktets pris til totalsummen
         sum = sum + vare.pris
     }
