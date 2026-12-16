@@ -8,7 +8,7 @@ VBN er en enkel nettbutikk for volleyballutstyr. Nettsiden er laget med HTML, CS
 ## Hvordan starter du nettsiden
 
 1. Åpne prosjektmappen i Visual Studio Code.
-2. Høyreklikk på `index.html` og velg **Open with Live Server**.
+2. Høyreklikk på `index.html` og velg **GO LIVE**.
 
 Nettsiden åpnes automatisk i nettleseren.
 
